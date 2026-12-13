@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8eaf2"><meta name="description" content="رحلة توتة التعليمية لتعلّم مهارات IT Support خلال 30 يوماً">
+  <title>Tutta’s IT Support Journey</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">✿</div><div><strong>Tutta’s Journey</strong><small>IT SUPPORT • 30 DAYS</small></div></div>
+    <div class="side-label">مساحة التعلّم</div>
+    <nav id="mainNav">
+      <button class="nav-link active" data-page="dashboard"><span>⌂</span> لوحة التقدم</button>
+      <button class="nav-link" data-page="calendar"><span>▦</span> خطة الـ 30 يوم</button>
+      <button class="nav-link" data-page="lesson"><span>✎</span> الدرس الحالي</button>
+      <button class="nav-link" data-page="timer"><span>◷</span> مؤقت الدراسة</button>
+      <button class="nav-link" data-page="simulator"><span>⌘</span> محاكي الدعم الفني</button>
+      <button class="nav-link" data-page="revision"><span>↻</span> مركز المراجعة</button>
+      <button class="nav-link" data-page="notes"><span>▤</span> ملاحظاتي</button>
+      <button class="nav-link" data-page="vocabulary"><span>Aa</span> المصطلحات التقنية</button>
+    </nav>
+    <div class="side-label">الاستعداد الوظيفي</div>
+    <nav>
+      <button class="nav-link" data-page="career"><span>♡</span> المسار المهني</button>
+      <button class="nav-link" data-page="reports"><span>▥</span> التقارير والإنجازات</button>
+      <button class="nav-link" data-page="graduation"><span>✧</span> صفحة التخرج</button>
+      <button class="nav-link" data-page="settings"><span>⚙</span> الإعدادات والنسخ الاحتياطي</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="coach-mini"><div class="coach-icon">☁</div><div><b>خذيها خطوة خطوة</b><small>اليوم الخفيف ما يقلل من قدراتك.</small></div></div><small class="version">Offline-first • Your progress stays on this device</small></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><button class="mobile-menu" id="menuToggle" aria-label="فتح القائمة">☰</button><div class="crumb" id="breadcrumb">مساحة توتة / لوحة التقدم</div><div class="top-actions"><span class="today-date" id="headerDate"></span><button class="avatar" title="Tutta">T</button></div></header>
+    <div class="content" id="view"></div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<div class="modal-backdrop" id="modal" hidden><section class="modal"><button class="modal-close" id="modalClose">×</button><div id="modalContent"></div></section></div>
+<script src="curriculum.js"></script><script src="app.js"></script>
+</body></html>
